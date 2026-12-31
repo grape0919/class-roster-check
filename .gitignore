@@ -1,0 +1,5 @@
+*
+!.gitignore
+!README.md
+!check.py
+!test_check.py
